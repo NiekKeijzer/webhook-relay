@@ -4,12 +4,12 @@ go 1.27.5
 
 require (
 	github.com/BurntSushi/toml v1.6.0
-	github.com/aws/aws-sdk-go-v2 v1.51.1
-	github.com/aws/aws-sdk-go-v2/service/sqs v1.55.2
+	github.com/aws/aws-sdk-go-v2 v1.51.2
+	github.com/aws/aws-sdk-go-v2/service/sqs v1.55.3
 )
 
 require (
-	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.19 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.19 // indirect
-	github.com/aws/smithy-go v1.31.2 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.20 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.20 // indirect
+	github.com/aws/smithy-go v1.32.0 // indirect
 )
